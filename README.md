@@ -20,13 +20,25 @@ Each date's target (1-5) is fixed, so running the script again does not keep add
 
 ## Usage
 
-Create a **separate** repo for the generated commits and clone it. Then run:
+1. Clone this tool:
 
-```bash
-python3 github_greener.py
-```
+   ```bash
+   git clone https://github.com/vaibhav-barman/github-greener.git
+   ```
 
-The script asks for your username, the path to that clone, a filename and the number of days. It asks for confirmation before committing and pushing.
+2. Create a **separate** repo on your own GitHub account for the generated commits, and clone it next to the tool (replace `YOUR_USERNAME` and `YOUR_REPO`):
+
+   ```bash
+   git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
+   ```
+
+3. Run the script:
+
+   ```bash
+   python3 github-greener/github_greener.py
+   ```
+
+4. Enter your username, `YOUR_REPO` as the repo path, a filename (default `data.txt`) and the number of days. The script asks for confirmation before committing and pushing.
 
 ## Commits not showing?
 
